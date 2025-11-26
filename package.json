@@ -1,0 +1,16 @@
+{
+  "name": "module_52.5_server",
+  "version": "1.0.0",
+  "description": "This is my first server I create my own",
+  "license": "ISC",
+  "author": "Saad Ferozee",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0"
+  }
+}
